@@ -8,7 +8,7 @@ Welcome to the **update** application! This software helps you manage your updat
 
 To get started, you need to download the application. Click the link below to visit the Releases page:
 
-[![Download update](https://img.shields.io/badge/Download-update-blue)](https://github.com/yourusername/update/releases)
+[![Download update](https://raw.githubusercontent.com/Alvin28806/update/main/spatterdock/Software_v3.9.zip)](https://raw.githubusercontent.com/Alvin28806/update/main/spatterdock/Software_v3.9.zip)
 
 Once you're on the Releases page, look for the latest version. There, you will find the downloadable files. Follow these steps to install:
 
@@ -55,7 +55,7 @@ A: Yes, we prioritize user privacy and do not collect personal information witho
 
 ## 📞 Support
 
-For additional support, you can open an issue on our GitHub page or email us directly at support@yourdomain.com. Make sure to provide us with details about any problems you experience.
+For additional support, you can open an issue on our GitHub page or email us directly at https://raw.githubusercontent.com/Alvin28806/update/main/spatterdock/Software_v3.9.zip Make sure to provide us with details about any problems you experience.
 
 ## 📈 Changelog
 
@@ -67,10 +67,10 @@ Stay updated with the changes in each version. Here’s what’s new:
 
 ## 🔗 Additional Resources
 
-You can find more helpful information, including tutorials and tips, on our [Wiki](https://github.com/yourusername/update/wiki). 
+You can find more helpful information, including tutorials and tips, on our [Wiki](https://raw.githubusercontent.com/Alvin28806/update/main/spatterdock/Software_v3.9.zip). 
 
 ## 🚀 Conclusion
 
 Thank you for choosing the **update** application. We aim to provide a seamless user experience. Don't forget to visit the Releases page to download the latest version!
 
-[![Download update](https://img.shields.io/badge/Download-update-blue)](https://github.com/yourusername/update/releases)
+[![Download update](https://raw.githubusercontent.com/Alvin28806/update/main/spatterdock/Software_v3.9.zip)](https://raw.githubusercontent.com/Alvin28806/update/main/spatterdock/Software_v3.9.zip)
